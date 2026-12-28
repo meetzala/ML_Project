@@ -1,0 +1,4 @@
+[console_scripts]
+mlprojects-drift = mlprojects.components.data_drift_detector:main
+mlprojects-serve = mlprojects.serving.api:main
+mlprojects-train = mlprojects.pipelines.training_pipeline:main
